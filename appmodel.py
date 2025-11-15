@@ -33,7 +33,7 @@ while ejecutar:
     for producto in lista_productos:
         print(f"ID: {producto.id}, Nombre: {producto.nombre}, Descripcion: {producto.descripcion}, Precio: {producto.precio}, Stock: {producto.cantidad}, Categoria: {producto.categoria}")
 
-    print("Elige el ID del producto que deseas comprar:")
+    print("Elige el ID del producto que deseas seleccionar:")
     producto_id = int(input())
 
     producto_seleccionado = None
